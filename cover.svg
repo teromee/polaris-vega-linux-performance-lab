@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="410" viewBox="0 0 1100 410" role="img">
+<title>Put three execution paths on the same clock</title>
+<rect width="1100" height="410" rx="24" fill="#101f30"/>
+<path d="M50 97H1050 M50 345H1050" stroke="#38516b"/>
+<text x="50" y="66" font-size="22" fill="#59dfd0" font-weight="700" font-family="system-ui, sans-serif">LINUX GPU RESEARCH / 01</text>
+<text x="50" y="145" font-size="36" fill="#ffffff" font-weight="650" font-family="system-ui, sans-serif">Put three execution paths on the same clock</text>
+<rect x="50" y="185" width="320" height="126" rx="16" fill="#182d43" stroke="#59dfd0"/>
+<text x="70" y="225" font-size="23" fill="#59dfd0" font-weight="700" font-family="system-ui, sans-serif">Serial</text>
+<text x="70" y="268" font-size="16" fill="#e3ebf3" font-weight="400" font-family="system-ui, sans-serif">Compute, pack, and copy</text>
+<rect x="390" y="185" width="320" height="126" rx="16" fill="#182d43" stroke="#7ee0ff"/>
+<text x="410" y="225" font-size="23" fill="#7ee0ff" font-weight="700" font-family="system-ui, sans-serif">Overlapped</text>
+<text x="410" y="268" font-size="16" fill="#e3ebf3" font-weight="400" font-family="system-ui, sans-serif">Independent queue submissions</text>
+<rect x="730" y="185" width="320" height="126" rx="16" fill="#182d43" stroke="#f2b96c"/>
+<text x="750" y="225" font-size="23" fill="#f2b96c" font-weight="700" font-family="system-ui, sans-serif">Fused</text>
+<text x="750" y="268" font-size="16" fill="#e3ebf3" font-weight="400" font-family="system-ui, sans-serif">Avoid intermediate traffic</text>
+<text x="50" y="380" font-size="17" fill="#bcd0e2" font-weight="400" font-family="system-ui, sans-serif">Same workload and correctness checks. Compare wall time and latency tails.</text>
+</svg>
